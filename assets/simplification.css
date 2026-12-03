@@ -64,15 +64,15 @@
 .simplified-home .pricing-card-rate{font-size:36px!important;line-height:1.2;letter-spacing:-.03em}
 .simplified-home .pricing-card-basis{font-size:15px}
 .simplified-home .pricing-card-description{font-size:16px!important}
-.simplified-home .pricing-market{margin-top:30px;padding-top:26px;border-top:1px solid var(--clarity-border)}
-.simplified-home .pricing-market .pricing-group-heading{margin-top:0}
-.simplified-home .pricing-market .pricing-card-grid{display:block!important}
-.simplified-home .pricing-market .pricing-card{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr) auto;grid-template-rows:auto auto;gap:10px 24px;align-items:center;background:var(--clarity-sage)}
-.simplified-home .pricing-market .pricing-card-name{grid-column:1;grid-row:1;margin:0}
-.simplified-home .pricing-market .pricing-card-rate{grid-column:1;grid-row:2;font-size:28px!important;margin:0}
-.simplified-home .pricing-market .pricing-card-basis{grid-column:2;grid-row:1;margin:0;font-weight:600}
-.simplified-home .pricing-market .pricing-card-description{grid-column:2;grid-row:2;margin:0}
-.simplified-home .pricing-market .pricing-card-action{grid-column:3;grid-row:1/3;margin:0}
+.simplified-home .pricing-onsite{margin-top:30px;padding-top:26px;border-top:1px solid var(--clarity-border)}
+.simplified-home .pricing-onsite .pricing-group-heading{margin-top:0}
+.simplified-home .pricing-onsite .pricing-card-grid{display:block!important}
+.simplified-home .pricing-onsite .pricing-card{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr) auto;grid-template-rows:auto auto;gap:10px 24px;align-items:center;background:var(--clarity-sage)}
+.simplified-home .pricing-onsite .pricing-card-name{grid-column:1;grid-row:1;margin:0}
+.simplified-home .pricing-onsite .pricing-card-rate{grid-column:1;grid-row:2;font-size:28px!important;margin:0}
+.simplified-home .pricing-onsite .pricing-card-basis{grid-column:2;grid-row:1;margin:0;font-weight:600}
+.simplified-home .pricing-onsite .pricing-card-description{grid-column:2;grid-row:2;margin:0}
+.simplified-home .pricing-onsite .pricing-card-action{grid-column:3;grid-row:1/3;margin:0}
 .simplified-home #closing{background:var(--clarity-sage);padding-block:34px!important}
 .simplified-home #closing h2{font-size:clamp(25px,2.8vw,36px);max-width:34ch}
 .simplified-home #faq details{border-radius:0;box-shadow:none;border:0;border-bottom:1px solid var(--clarity-border);margin:0;background:transparent;padding:0}
@@ -80,8 +80,8 @@
 .simplified-home #faq details p{font-size:16px;max-width:85ch;margin:0 0 22px}
 .simplified-home .blog-entry{border-top:1px solid var(--clarity-border)}
 @supports(grid-template-rows:subgrid){.simplified-home .service-card-copy{row-gap:14px}.simplified-home .pricing-client .pricing-card-grid{row-gap:14px}.simplified-home .pricing-client .pricing-card{grid-row:span 5;display:grid;grid-template-rows:subgrid;row-gap:14px}.simplified-home .pricing-client .pricing-card>*{margin:0}.simplified-home .pricing-client .pricing-card-action{align-self:end}}
-@media(max-width:1000px){.simplified-home .situations-stack{grid-template-columns:1fr}.simplified-home .pricing-market .pricing-card{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.simplified-home .pricing-market .pricing-card-action{grid-column:1/-1;grid-row:3;justify-self:start}.simplified-home .working-steps{gap:14px}}
-@media(max-width:760px){#main.simplified-home>.export-hero{display:flex;flex-direction:column;gap:26px;padding-top:24px;padding-bottom:34px}.simplified-home .folira-hero-text{order:0!important}.simplified-home .folira-hero-media{order:1!important}.simplified-home .video-message h1{font-size:clamp(32px,8vw,44px)!important;max-width:22ch}.simplified-home .hero-promise{font-size:17px!important}.simplified-home>.section{padding-block:36px!important}.simplified-home .service-catalogue,.simplified-home .working-steps,.simplified-home .pricing-client .pricing-card-grid{display:grid!important;grid-template-columns:1fr}.simplified-home .service-card-copy{padding:22px;display:flex;gap:12px}.simplified-home .service-card img{aspect-ratio:2.8}.simplified-home .pricing-client .pricing-card{grid-row:auto;display:flex;gap:14px}.simplified-home .pricing-market .pricing-card{display:flex!important;flex-direction:column;align-items:stretch;gap:14px}.simplified-home .pricing-card-action{margin-top:8px}.simplified-home .working-steps li{font-size:16px}.simplified-home .service-card-copy h3{font-size:26px}.simplified-home .bio{gap:28px}.simplified-home .situation-card{padding:18px}.clarity-disclosure>summary{padding:16px}.simplified-home #example>.wrap{width:calc(100% - 28px)}}
+@media(max-width:1000px){.simplified-home .situations-stack{grid-template-columns:1fr}.simplified-home .pricing-onsite .pricing-card{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.simplified-home .pricing-onsite .pricing-card-action{grid-column:1/-1;grid-row:3;justify-self:start}.simplified-home .working-steps{gap:14px}}
+@media(max-width:760px){#main.simplified-home>.export-hero{display:flex;flex-direction:column;gap:26px;padding-top:24px;padding-bottom:34px}.simplified-home .folira-hero-text{order:0!important}.simplified-home .folira-hero-media{order:1!important}.simplified-home .video-message h1{font-size:clamp(32px,8vw,44px)!important;max-width:22ch}.simplified-home .hero-promise{font-size:17px!important}.simplified-home>.section{padding-block:36px!important}.simplified-home .service-catalogue,.simplified-home .working-steps,.simplified-home .pricing-client .pricing-card-grid{display:grid!important;grid-template-columns:1fr}.simplified-home .service-card-copy{padding:22px;display:flex;gap:12px}.simplified-home .service-card img{aspect-ratio:2.8}.simplified-home .pricing-client .pricing-card{grid-row:auto;display:flex;gap:14px}.simplified-home .pricing-onsite .pricing-card{display:flex!important;flex-direction:column;align-items:stretch;gap:14px}.simplified-home .pricing-card-action{margin-top:8px}.simplified-home .working-steps li{font-size:16px}.simplified-home .service-card-copy h3{font-size:26px}.simplified-home .bio{gap:28px}.simplified-home .situation-card{padding:18px}.clarity-disclosure>summary{padding:16px}.simplified-home #example>.wrap{width:calc(100% - 28px)}}
 @media(prefers-reduced-motion:reduce){.simplified-home *{scroll-behavior:auto!important}}
 .simplified-home .working-steps li{counter-increment:none}
 /* Balanced introduction: the headline spans the layout instead of forming a tall left column. */
@@ -114,12 +114,12 @@
 @media(max-width:760px){.simplified-home .tools-grid{grid-template-columns:1fr}.simplified-home .tool-item{display:block;grid-row:auto}.simplified-home .tool-item dd{margin-top:10px}.simplified-home .tools-note{padding:18px}.simplified-home .signature-handwritten img{width:260px}}
 /* The previous subgrid used display:contents: restore real groups so the gap exists. */
 #main.simplified-home #offers .pricing-overview>.pricing-client,
-#main.simplified-home #offers .pricing-overview>.pricing-market{display:block!important}
-#main.simplified-home #offers .pricing-overview>.pricing-market{margin-top:56px!important;padding-top:32px!important;border-top:1px solid var(--clarity-border)}
+#main.simplified-home #offers .pricing-overview>.pricing-onsite{display:block!important}
+#main.simplified-home #offers .pricing-overview>.pricing-onsite{margin-top:56px!important;padding-top:32px!important;border-top:1px solid var(--clarity-border)}
 #main.simplified-home #offers .pricing-group-heading{margin-bottom:24px!important;line-height:1.3}
 #main.simplified-home #offers .pricing-client .pricing-card-grid{column-gap:24px}
 #main.simplified-home #offers .pricing-card{padding:28px}
-#main.simplified-home #offers .pricing-market .pricing-card{grid-row:auto;column-gap:32px;row-gap:16px}
+#main.simplified-home #offers .pricing-onsite .pricing-card{grid-row:auto;column-gap:32px;row-gap:16px}
 #main.simplified-home #offers .pricing-note{margin-top:26px;line-height:1.65}
 #main.simplified-home #closing{padding-block:56px!important}
 #main.simplified-home #closing .closing-statement{color:#202a23;line-height:1.3;max-width:36ch;margin-bottom:20px}
@@ -127,7 +127,7 @@
 #main.simplified-home #closing .closing-keyword{color:var(--brand-coral,#fc5b34)!important}
 #main.simplified-home #closing .closing-keyword *{color:inherit!important}
 #main.simplified-home #closing p{margin-bottom:24px}
-@media(max-width:760px){#main.simplified-home #offers .pricing-overview>.pricing-market{margin-top:38px!important;padding-top:26px!important}#main.simplified-home #offers .pricing-card{padding:24px}#main.simplified-home #offers .pricing-group-heading{margin-bottom:20px!important}#main.simplified-home #closing{padding-block:40px!important}}
+@media(max-width:760px){#main.simplified-home #offers .pricing-overview>.pricing-onsite{margin-top:38px!important;padding-top:26px!important}#main.simplified-home #offers .pricing-card{padding:24px}#main.simplified-home #offers .pricing-group-heading{margin-bottom:20px!important}#main.simplified-home #closing{padding-block:40px!important}}
 /* French headline: neutral lettering, one discreet underline on the service phrase. */
 html[lang^="fr"] .simplified-home .hero-heading-balanced h1,
 html[lang^="fr"] .simplified-home .hero-heading-balanced h1 *{color:#202a23!important}
@@ -144,3 +144,10 @@ html[lang^="fr"] .simplified-home .hero-heading-balanced h1 .hero-keyphrase *{co
 /* Bio simplificada: assinatura original, tinta preta em todos os idiomas. */
 .simplified-home #about .signature-handwritten img{filter:brightness(0)!important}
 .simplified-home #about .profile-card-caption>.profile-card-role:first-child{margin-top:0}
+
+/* Keep the pricing text readable at tablet widths without narrow three-column cards. */
+@media(min-width:761px) and (max-width:999px){
+ .simplified-home .pricing-client .pricing-card-grid{grid-template-columns:minmax(0,1fr)}
+ .simplified-home .pricing-client .pricing-card{display:flex;grid-row:auto;gap:14px}
+ .simplified-home .pricing-client .pricing-card-action{margin-top:8px}
+}

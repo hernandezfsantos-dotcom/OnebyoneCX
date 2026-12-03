@@ -75,6 +75,16 @@
   text-decoration: none;
 }
 .service-card-action { margin-top: auto; }
+.service-card-copy > *, .pricing-card > * { min-width: 0; }
+.pricing-card-rate { overflow-wrap: anywhere; }
+@media (min-width: 761px) {
+  .service-catalogue .service-card-copy .service-card-action {
+    align-self: stretch;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+  }
+}
 .service-card-link:hover .service-card-action,
 .service-action:hover { background: #ffc6b6; }
 .service-page {
@@ -124,6 +134,7 @@
 .service-hero img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 4/3;
   object-fit: cover;
   border-radius: 20px;
@@ -237,7 +248,7 @@
     .pricing-overview > section, .pricing-overview .pricing-card-grid { display: contents; }
     #offers .pricing-group-heading { grid-row: 1; align-self: end; }
     #offers #pricing-client-heading { grid-column: 1 / 4; }
-    #offers #pricing-market-heading { grid-column: 4; }
+    #offers #pricing-onsite-heading { grid-column: 4; }
     .pricing-overview .pricing-card { grid-row: 2 / span 5; }
   }
 }
