@@ -1,0 +1,69 @@
+/* French-only additions; loaded exclusively by the two French home URLs. */
+html[lang^="fr"] .simplified-home .hero-heading-balanced .journey-title{font-size:clamp(2rem,4.35vw,3.75rem)!important;line-height:1.16;letter-spacing:-.045em;max-width:100%;text-wrap:balance}
+.journey-title .hero-title-line{display:block}
+.journey-title .hero-title-line+.hero-title-line{margin-top:.12em}
+.journey-title .hero-keyphrase{color:#fc5b34!important}
+.journey-cases{margin-top:30px}
+.journey-cases>h3{font-size:clamp(1.35rem,2.4vw,1.7rem);margin:0 0 12px}
+.journey-case-intro{max-width:65ch;color:#555}
+.journey-case-grid,.journey-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.journey-case{min-width:0;border:1px solid #d5dfd7;border-radius:16px;background:#fff;align-self:start}
+.journey-case summary{list-style:none;padding:22px;cursor:pointer;display:grid;grid-template-columns:28px minmax(0,1fr) 18px;gap:12px;align-items:start;font-size:1rem;font-weight:600;line-height:1.45}
+.journey-case summary::-webkit-details-marker{display:none}
+.journey-case summary::after{content:'+';font-size:1.5rem;font-weight:400;line-height:1}
+.journey-case[open] summary::after{content:'−'}
+.journey-case summary svg{width:26px;height:26px;color:#202a23}
+.journey-case[open]{background:#edf3ee}
+.journey-case-body{padding:0 22px 22px;font-size:1rem;line-height:1.65}
+.journey-case-body p{margin:0 0 14px}
+.journey-case-body .journey-case-label{font-size:.875rem;font-weight:600;color:#555}
+.journey-case-body a{display:inline-block;font-weight:600;text-underline-offset:4px}
+.journey-cases-note{margin:14px 0 0;font-size:.875rem;color:#666}
+#main.simplified-home #illustration .wrap>h2{margin-bottom:24px}
+.journey-timeline{padding:0;margin:0;list-style:none}
+.journey-timeline li{min-width:0;padding:24px;border:1px solid #d5dfd7;border-radius:16px;background:#edf3ee}
+.journey-phase{display:inline-block;border-radius:30px;padding:5px 12px;background:#fff;color:#202a23;font-size:.875rem;font-weight:650;margin-bottom:16px}
+.journey-timeline h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.03em;margin:0 0 12px}
+.journey-timeline p{font-size:1rem;line-height:1.65;margin:0}
+.journey-timeline-note{font-size:.95rem;color:#555;margin:18px 0 0}
+.journey-contact-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.journey-contact-links .hero-secondary{align-self:center;font-size:1rem}
+#contact .journey-form{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding:clamp(20px,3vw,32px);background:#fff;border:1px solid #dedede;border-radius:20px;min-width:0}
+.journey-form *,.journey-form *::before,.journey-form *::after{box-sizing:border-box}
+.journey-form fieldset{min-width:0;border:0;padding:0;margin:0}
+.journey-form legend{font-size:1.05rem;font-weight:650;padding:0;margin-bottom:12px;line-height:1.4}
+.journey-form .journey-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.journey-form .journey-choice{display:grid;grid-template-columns:18px minmax(0,1fr);align-content:start;gap:10px;padding:15px;border:1px solid #d5dfd7;border-radius:12px;background:#fff;cursor:pointer;margin:0;min-width:0;font-size:1rem}
+.journey-choice:has(input:checked){border-color:#202a23;background:#edf3ee;box-shadow:inset 0 0 0 1px #202a23}
+.journey-choice:has(input:focus-visible){outline:2px solid #202a23;outline-offset:4px}
+.journey-form .journey-choice input{width:18px;height:18px;margin:3px 0 0;padding:0;accent-color:#fc5b34}
+.journey-choice strong{display:block;font-size:1rem;line-height:1.35}
+.journey-choice small{display:block;margin-top:6px;font-size:.875rem;line-height:1.5;color:#555;font-weight:400}
+.journey-form .journey-field{display:block;margin:0;font-size:1rem;line-height:1.5;font-weight:550;min-width:0}
+.journey-field .optional,.journey-form .journey-help{font-size:.875rem;font-weight:400;color:#666}
+.journey-form .journey-help{margin:8px 0 0;line-height:1.55}
+.journey-form .journey-field>:is(input,textarea,select){display:block;width:100%;min-width:0;max-width:100%;margin-top:8px;border:1px solid #c9cfc9;border-radius:10px;padding:12px;background:#fff;color:#171717;font-size:1rem;font-weight:400;line-height:1.45}
+.journey-form textarea{min-height:150px;resize:vertical}
+.journey-form .journey-onsite{padding:18px;border:1px solid #d5dfd7;border-radius:12px;background:#f5f8f5}
+.journey-onsite[hidden]{display:none!important}
+.journey-onsite legend{padding-inline:5px}
+.journey-onsite-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.journey-onsite-fields>:first-child{grid-column:1/-1}
+.journey-form .journey-languages{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 18px}
+.journey-languages legend{font-size:1rem;font-weight:550;margin-bottom:8px}
+.journey-form .journey-languages label{display:inline-flex;align-items:center;gap:8px;margin:0;font-size:1rem;font-weight:400}
+.journey-form .journey-languages input{width:18px;height:18px;margin:0;accent-color:#fc5b34}
+.journey-attachment{padding-top:20px;border-top:1px solid #dedede;min-width:0}
+.journey-form input[type="file"]{padding:9px;font-size:.875rem;overflow:hidden}
+.journey-form input[type="file"]::file-selector-button{border:0;border-radius:7px;background:#edf3ee;color:#202a23;font:inherit;font-weight:600;padding:9px 10px;margin-right:10px;cursor:pointer}
+.journey-attachment-status{margin:8px 0 0;font-size:.875rem;color:#555;overflow-wrap:anywhere}
+.journey-attachment-status.is-error{color:#a12616;font-weight:550}
+.journey-remove-file{border:0;background:transparent;color:#202a23;text-decoration:underline;text-underline-offset:4px;padding:8px 0 0;font:inherit;font-size:.875rem;cursor:pointer}
+.journey-form [hidden]{display:none!important}
+.journey-form .journey-submit{justify-self:start;font-size:1rem}
+.journey-form .contact-status{font-size:.875rem;line-height:1.65;margin-top:14px;color:#555}
+.journey-form :is(input,textarea,select,button):focus-visible,.journey-case summary:focus-visible{outline:2px solid #202a23;outline-offset:4px}
+.journey-form .journey-honeypot{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:1000px){#contact .two:has(.journey-form){grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,56px);align-items:start}}
+@media(max-width:999px){#contact .two:has(.journey-form){grid-template-columns:minmax(0,1fr)}.journey-case-grid,.journey-timeline{grid-template-columns:minmax(0,1fr);gap:14px}.journey-case summary{padding:18px}.journey-timeline li{padding:22px}}
+@media(max-width:760px){html[lang^="fr"] .simplified-home .hero-heading-balanced .journey-title{font-size:clamp(1.85rem,7.5vw,2.5rem)!important;line-height:1.2}.journey-title .hero-title-line+.hero-title-line{margin-top:.2em}.journey-form .journey-choice-grid,.journey-onsite-fields{grid-template-columns:minmax(0,1fr)}#contact .journey-form{padding:20px;gap:20px}.journey-form .journey-onsite{padding:14px}.journey-contact-links{gap:18px}}
