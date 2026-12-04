@@ -36,13 +36,19 @@ function setupIntroVideo(){
   if(result&&typeof result.catch==='function')result.then(()=>{attempting=false;started=true;playButton.hidden=true;}).catch(()=>{attempting=false;if(valid())playButton.hidden=false;});
   else attempting=false;
  };
- const userStart=()=>{if(valid()&&!started){video.muted=true;start();}};
+ const userStart=()=>{if(valid()&&!started){video.muted=true;if(lang==='fr'&&video.dataset.mediaFailed==='true'){video.dataset.mediaFailed='false';video.load();}start();}};
  playButton.addEventListener('click',userStart);
  const clean=()=>{document.removeEventListener('pointerdown',userStart);document.removeEventListener('keydown',userStart);document.removeEventListener('visibilitychange',visible);};
  const visible=()=>{if(!document.hidden&&!reduced)start();};
  video.addEventListener('playing',()=>{started=true;attempting=false;video.dataset.playbackState='playing';playButton.hidden=true;clean();},{once:true});
  video.addEventListener('ended',()=>{finished=true;video.dataset.playbackState='ended';clean();playButton.hidden=true;video.dataset.introFinished='true';video.autoplay=false;video.removeAttribute('autoplay');introPlayback={time:video.currentTime,finished:true,paused:true};},{once:true});
- video.addEventListener('error',()=>{if(valid())playButton.hidden=false;});
+ const mediaError=()=>{if(!valid())return;playButton.hidden=false;if(lang==='fr'){started=false;attempting=false;video.dataset.mediaFailed='true';if(video.poster){frame.style.backgroundImage='url("'+video.poster+'")';frame.style.backgroundSize='contain';frame.style.backgroundPosition='center';frame.style.backgroundRepeat='no-repeat';}video.style.visibility='hidden';}};
+ video.addEventListener('error',mediaError);
+ if(lang==='fr'){
+  video.querySelectorAll('source').forEach(source=>source.addEventListener('error',mediaError));
+  video.addEventListener('loadeddata',()=>{video.dataset.mediaFailed='false';video.style.visibility='';});
+  if(video.error)mediaError();
+ }
  if(introPlayback){
   const previous=introPlayback;video.autoplay=false;video.removeAttribute('autoplay');video.pause();
   const restore=()=>{if(Number.isFinite(video.duration))video.currentTime=Math.min(previous.time,video.duration);if(previous.finished)video.dataset.introFinished='true';else if(!previous.paused&&!reduced)start();else if(!finished)playButton.hidden=false;};
