@@ -533,3 +533,16 @@
     border-radius: 20px;
   }
 }
+
+/* Keep the editorial call-to-action aligned with the warmer interface */
+.simplified-home #latest-blog .btn {
+  border-color: var(--warm-coral);
+  background: var(--warm-coral);
+  color: #171717;
+  box-shadow: 0 6px 18px rgba(232, 76, 48, .18);
+}
+.simplified-home #latest-blog .btn:hover {
+  border-color: var(--warm-coral-dark);
+  background: var(--warm-coral-dark);
+  color: #fff;
+}
