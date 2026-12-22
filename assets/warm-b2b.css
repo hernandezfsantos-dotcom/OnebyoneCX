@@ -185,3 +185,142 @@
     background-size: 21px 21px;
   }
 }
+
+
+/* Compact secondary About section */
+.simplified-home #about {
+  padding-block: 34px !important;
+}
+.simplified-home #about .bio {
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr);
+  align-items: start;
+  gap: 26px;
+  padding: 32px;
+  border-radius: 20px;
+}
+.simplified-home #about .profile-card-shell {
+  width: 118px;
+  max-width: 118px;
+  min-width: 0;
+  margin: 0;
+  perspective: none;
+}
+.simplified-home #about .profile-card,
+.simplified-home #about .profile-card-shell.motion-ready:not(.visible) .profile-card,
+.simplified-home #about .profile-card-shell.visible .profile-card {
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none;
+}
+.simplified-home #about .profile-photo-frame {
+  width: 118px;
+  height: 118px;
+  aspect-ratio: 1;
+  border: 4px solid rgba(255, 255, 255, .86);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 7px 20px rgba(32, 42, 35, .10);
+}
+.simplified-home #about .profile-card .portrait {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 22%;
+  transform: none !important;
+}
+.simplified-home #about .profile-card-caption {
+  display: none;
+}
+.simplified-home #about .bio-copy .eyebrow {
+  margin-bottom: 8px;
+}
+.simplified-home #about .bio-copy h2 {
+  margin-bottom: 18px;
+  font-size: clamp(32px, 3.2vw, 44px);
+}
+.simplified-home #about .bio-copy .bio-statement {
+  max-width: 38ch;
+  margin-bottom: 18px;
+  font-size: clamp(19px, 1.65vw, 24px) !important;
+  line-height: 1.42 !important;
+}
+.simplified-home #about .bio-copy > p:not(.bio-statement):not(.signature) {
+  margin-bottom: 13px;
+  font-size: 14px;
+  line-height: 1.58;
+}
+.simplified-home #about .signature-handwritten {
+  margin-top: 12px;
+}
+.simplified-home #about .signature-handwritten img {
+  width: 190px;
+  max-width: 46vw;
+}
+
+@media (max-width: 760px) {
+  .simplified-home #about {
+    padding-block: 20px !important;
+  }
+  .simplified-home #about .bio {
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 0 14px !important;
+    padding: 22px 20px 24px !important;
+    border-radius: 18px;
+  }
+  .simplified-home #about .profile-card-shell {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 74px;
+    max-width: 74px;
+    margin: 0;
+  }
+  .simplified-home #about .profile-photo-frame {
+    width: 74px;
+    height: 74px;
+    border-width: 3px;
+  }
+  .simplified-home #about .bio-copy {
+    display: contents;
+  }
+  .simplified-home #about .bio-copy .eyebrow {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+    margin: 2px 0 4px;
+    font-size: 11px;
+  }
+  .simplified-home #about .bio-copy h2 {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+    margin: 0;
+    font-size: 32px;
+  }
+  .simplified-home #about .bio-copy .bio-statement {
+    grid-column: 1 / -1;
+    margin: 22px 0 14px;
+    font-size: 20px !important;
+    line-height: 1.42 !important;
+  }
+  .simplified-home #about .bio-copy > p:not(.bio-statement):not(.signature) {
+    grid-column: 1 / -1;
+    margin-bottom: 11px;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  .simplified-home #about .signature-handwritten {
+    grid-column: 1 / -1;
+    margin: 6px 0 0;
+  }
+  .simplified-home #about .signature-handwritten img {
+    width: 148px;
+    max-width: 45vw;
+  }
+}
