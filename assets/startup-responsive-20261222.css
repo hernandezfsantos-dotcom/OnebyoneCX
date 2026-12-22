@@ -1,13 +1,23 @@
 :root {
-  --startup-bg: #fffbf7;
-  --startup-surface: #ffffff;
-  --startup-ink: #202a23;
-  --startup-coral: #ff5b3d;
-  --startup-coral-dark: #e84c30;
-  --startup-peach: #fff0e8;
-  --startup-mint: #eaf6ee;
-  --startup-line: rgba(32, 42, 35, .10);
-  --startup-shadow: 0 18px 55px rgba(32, 42, 35, .08);
+  --paper: #fbf7f2;
+  --ink: #26312c;
+  --muted: #6d746f;
+  --line: #e4ddd7;
+  --petrol: #26312c;
+  --coral: #d96f57;
+  --brand-coral: #d96f57;
+  --peach: #f4e7e1;
+  --mint: #dde9df;
+  --beige: #fffdfc;
+  --startup-bg: #fbf7f2;
+  --startup-surface: #fffdfc;
+  --startup-ink: #26312c;
+  --startup-coral: #d96f57;
+  --startup-coral-dark: #b95745;
+  --startup-peach: #f4e7e1;
+  --startup-mint: #dde9df;
+  --startup-line: rgba(38, 49, 44, .12);
+  --startup-shadow: 0 14px 42px rgba(38, 49, 44, .055);
 }
 
 /* Modern, warm startup layer. Content and SEO hierarchy remain in the HTML. */
@@ -15,8 +25,8 @@ html { background: var(--startup-bg); }
 body {
   overflow-x: hidden;
   background:
-    radial-gradient(circle at 5% 2%, rgba(255, 197, 177, .26), transparent 19rem),
-    radial-gradient(circle at 96% 4%, rgba(190, 228, 201, .23), transparent 22rem),
+    radial-gradient(circle at 5% 2%, rgba(217, 111, 87, .10), transparent 19rem),
+    radial-gradient(circle at 96% 4%, rgba(168, 194, 173, .12), transparent 22rem),
     var(--startup-bg);
   color: var(--startup-ink);
 }
@@ -42,8 +52,8 @@ body {
   padding: 10px 14px 10px 20px;
   border: 1px solid rgba(255,255,255,.82);
   border-radius: 22px;
-  background: rgba(255,255,255,.88);
-  box-shadow: 0 12px 38px rgba(32,42,35,.08);
+  background: rgba(255,253,252,.92);
+  box-shadow: 0 10px 32px rgba(38,49,44,.055);
   -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
 }
@@ -235,8 +245,8 @@ body {
   padding: clamp(34px, 5vw, 64px);
   border: 0;
   border-radius: 32px;
-  background: linear-gradient(135deg, var(--startup-peach), #fff7f2);
-  box-shadow: 0 15px 44px rgba(232,76,48,.065);
+  background: linear-gradient(135deg, var(--startup-peach), #fbf7f2);
+  box-shadow: 0 12px 36px rgba(38,49,44,.045);
 }
 .simplified-home .mission-example .wrap::after {
   content: "";
@@ -326,7 +336,7 @@ body {
 .simplified-home .onsite-secondary .wrap {
   padding: clamp(30px, 5vw, 56px);
   border-radius: 28px;
-  background: linear-gradient(135deg, var(--startup-mint), #f6fbf7);
+  background: linear-gradient(135deg, var(--startup-mint), #f4f8f4);
 }
 .simplified-home .onsite-secondary-card {
   max-width: 1000px;
@@ -350,7 +360,7 @@ body {
 }
 .simplified-home #contact .journey-form {
   border-radius: 28px;
-  background: linear-gradient(145deg, #fff7f2, #fff);
+  background: linear-gradient(145deg, #f8efeb, #fffdfc);
   box-shadow: var(--startup-shadow);
 }
 .simplified-home #contact .journey-choice,
