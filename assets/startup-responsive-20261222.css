@@ -545,3 +545,11 @@ body {
     transform: translateY(-4px);
   }
 }
+
+@media (min-width: 1101px) {
+  .simplified-home .video-label {
+    white-space: nowrap;
+    font-size: .72rem;
+    letter-spacing: .025em;
+  }
+}
