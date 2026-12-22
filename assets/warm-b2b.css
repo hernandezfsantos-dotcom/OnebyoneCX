@@ -324,3 +324,212 @@
     max-width: 45vw;
   }
 }
+
+/* Warm interface pass — icons, information cards and forms */
+.simplified-home .journey-case {
+  overflow: hidden;
+  border: 0;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(32, 42, 35, .065);
+}
+.simplified-home .journey-case:nth-child(3n + 1) { background: var(--warm-peach); }
+.simplified-home .journey-case:nth-child(3n + 2) { background: var(--warm-mint); }
+.simplified-home .journey-case:nth-child(3n) { background: #fff; }
+.simplified-home .journey-case[open] {
+  background: inherit;
+  box-shadow: 0 14px 34px rgba(32, 42, 35, .09);
+}
+.simplified-home .journey-case summary {
+  grid-template-columns: 44px minmax(0, 1fr) 36px;
+  align-items: center;
+  padding: 20px;
+}
+.simplified-home .journey-case summary svg {
+  box-sizing: content-box;
+  width: 22px;
+  height: 22px;
+  padding: 10px;
+  border-radius: 50%;
+  color: var(--warm-coral-dark);
+  background: rgba(255, 255, 255, .78);
+}
+.simplified-home .journey-case:nth-child(3n + 2) summary svg { color: #2f7048; }
+.simplified-home .journey-case summary::after {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: var(--warm-coral-dark);
+  background: var(--warm-peach-strong);
+  font-size: 20px;
+  line-height: 1;
+}
+.simplified-home .journey-case:nth-child(3n + 2) summary::after {
+  color: #2f7048;
+  background: var(--warm-mint-strong);
+}
+.simplified-home .journey-case-body { padding: 0 20px 22px 76px; }
+
+.simplified-home #illustration .journey-timeline li {
+  border: 0;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(32, 42, 35, .06);
+}
+.simplified-home #illustration .journey-timeline li:nth-child(1) { background: #fff; }
+.simplified-home #illustration .journey-timeline li:nth-child(2) { background: var(--warm-peach); }
+.simplified-home #illustration .journey-timeline li:nth-child(3) { background: var(--warm-mint); }
+.simplified-home #illustration .journey-phase {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #5b625d;
+}
+.simplified-home #illustration .journey-phase::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--warm-coral);
+  box-shadow: 0 0 0 5px var(--warm-peach);
+}
+.simplified-home #illustration .journey-timeline li:nth-child(3) .journey-phase::before {
+  background: #4c8a61;
+  box-shadow: 0 0 0 5px var(--warm-mint-strong);
+}
+.simplified-home .journey-contact-links .btn,
+.simplified-home #closing .btn,
+.simplified-home #contact button[type="submit"] {
+  border-color: var(--warm-coral);
+  background: var(--warm-coral);
+  color: #171717;
+  box-shadow: 0 6px 18px rgba(232, 76, 48, .18);
+}
+.simplified-home .journey-contact-links .btn:hover,
+.simplified-home #closing .btn:hover,
+.simplified-home #contact button[type="submit"]:hover {
+  border-color: var(--warm-coral-dark);
+  background: var(--warm-coral-dark);
+  color: #fff;
+}
+
+.simplified-home #offers .pricing-card {
+  border: 0;
+  border-top: 4px solid var(--warm-peach-strong);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(32, 42, 35, .065);
+}
+.simplified-home #offers .pricing-client .pricing-card:nth-child(2) {
+  border-top-color: var(--warm-coral);
+  background: var(--warm-peach);
+}
+.simplified-home #offers .pricing-client .pricing-card:nth-child(3),
+.simplified-home #offers .pricing-onsite .pricing-card {
+  border-top-color: #8fc5a1;
+  background: var(--warm-mint);
+}
+.simplified-home #offers .pricing-card-action {
+  border-radius: 999px;
+  box-shadow: 0 5px 16px rgba(232, 76, 48, .14);
+}
+
+.simplified-home #faq details {
+  margin-bottom: 10px !important;
+  padding: 0 18px !important;
+  border: 0 !important;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(32, 42, 35, .045);
+}
+.simplified-home #faq details:nth-of-type(odd) { background: var(--warm-peach); }
+.simplified-home #faq details:nth-of-type(even) { background: var(--warm-mint); }
+.simplified-home #faq details > summary {
+  min-height: 62px;
+  padding: 17px 48px 17px 2px;
+}
+.simplified-home #faq details > p {
+  padding: 0 44px 20px 2px;
+}
+.simplified-home #faq details[open] {
+  box-shadow: 0 10px 26px rgba(32, 42, 35, .075);
+}
+
+.simplified-home #contact .journey-form {
+  border: 0;
+  border-radius: 24px;
+  background: #fffaf6;
+  box-shadow: 0 16px 42px rgba(32, 42, 35, .075);
+}
+.simplified-home #contact .journey-choice {
+  border: 0;
+  border-radius: 16px;
+  background: var(--warm-peach);
+}
+.simplified-home #contact .journey-choice:nth-child(2) { background: var(--warm-mint); }
+.simplified-home #contact .journey-choice:has(input:checked) {
+  border-color: transparent;
+  background: var(--warm-peach);
+  box-shadow: inset 0 0 0 2px var(--warm-coral), 0 7px 18px rgba(232, 76, 48, .08);
+}
+.simplified-home #contact .journey-choice:nth-child(2):has(input:checked) {
+  background: var(--warm-mint);
+  box-shadow: inset 0 0 0 2px #4c8a61, 0 7px 18px rgba(76, 138, 97, .08);
+}
+.simplified-home #contact .journey-field > :is(input, textarea, select) {
+  border-color: #eadfd6;
+  border-radius: 14px;
+  background: #fffefd;
+}
+.simplified-home #contact .journey-field > :is(input, textarea, select):focus {
+  outline: 0;
+  border-color: var(--warm-coral);
+  box-shadow: 0 0 0 4px rgba(255, 91, 61, .12);
+}
+.simplified-home #contact .journey-onsite {
+  border: 0;
+  border-radius: 16px;
+  background: var(--warm-mint);
+}
+.simplified-home #contact .journey-attachment {
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--warm-peach);
+}
+.simplified-home #contact input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 9px 13px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--warm-peach-strong);
+  color: var(--warm-ink);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.simplified-home #audience .audience-sector:nth-child(3n + 2) > svg {
+  color: #2f7048;
+  background: rgba(255, 255, 255, .8);
+}
+.simplified-home #audience .audience-sector:nth-child(3n) > svg {
+  background: var(--warm-peach);
+}
+
+@media (max-width: 760px) {
+  .simplified-home .journey-case summary {
+    grid-template-columns: 42px minmax(0, 1fr) 34px;
+    padding: 17px;
+  }
+  .simplified-home .journey-case-body { padding: 0 17px 19px; }
+  .simplified-home #illustration .journey-timeline li { padding: 21px; }
+  .simplified-home #faq details { padding-inline: 15px !important; }
+  .simplified-home #faq details > summary { padding-right: 44px; }
+  .simplified-home #contact .journey-form {
+    padding: 20px;
+    border-radius: 20px;
+  }
+}
