@@ -756,3 +756,135 @@ html,body{background:var(--ob-paper);color:var(--ob-ink)}
   #main.simplified-home #offers .pricing-client .pricing-card .pricing-card-action{grid-area:action;margin:2px 0 0}
 }
 #main.simplified-home .journey-honeypot input{width:1px!important;height:1px!important;padding:0!important;border:0!important}
+
+/* Phone reading rhythm. Keep the approved media and the wider layouts intact. */
+@media (max-width: 760px) {
+  #main.simplified-home {
+    --phone-gutter: clamp(20px, 5.7vw, 36px);
+    --phone-section: clamp(34px, 8.7vw, 56px);
+  }
+  #main.simplified-home .wrap,
+  #main.simplified-home > #home.export-hero {
+    width: calc(100% - var(--phone-gutter) * 2);
+    max-width: 580px;
+  }
+  #main.simplified-home > #home.export-hero {
+    gap: 20px;
+    padding-block: 20px 34px;
+  }
+  #main.simplified-home #home h1 {
+    font-size: clamp(30px, 8.2vw, 49px);
+    line-height: 1.06;
+    letter-spacing: -.05em;
+    text-wrap: balance;
+  }
+  #main.simplified-home #home .model-film {
+    aspect-ratio: 1280 / 676;
+    max-height: none;
+  }
+  #main.simplified-home #home .model-film video {object-fit: contain}
+  #main.simplified-home #home :is(.hero-promise,.intro-copy) {
+    font-size: 1rem;
+    line-height: 1.58;
+  }
+  #main.simplified-home #home .intro-copy {margin-block: 12px 0}
+  #main.simplified-home #home .hero-actions {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 21px;
+  }
+  #main.simplified-home #home .hero-actions .btn {min-width: 0; align-self: flex-start}
+  #main.simplified-home #home .hero-secondary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 1px;
+    width: fit-content;
+    font-size: .9rem;
+  }
+  #main.simplified-home #home .hero-human-note {margin-top: 16px}
+  #main.simplified-home > section.section {padding-block: var(--phone-section)}
+  #main.simplified-home > #about.section {padding-block: var(--phone-section) !important}
+  #main.simplified-home > section.section h2 {
+    font-size: clamp(26px, 7vw, 36px);
+    line-height: 1.13;
+    letter-spacing: -.04em;
+    margin-bottom: 16px;
+  }
+  #main.simplified-home #services .services-intro {margin-bottom: 22px}
+  #main.simplified-home #services .service-card-link {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  #main.simplified-home #services .service-card-link > img {
+    grid-area: 1 / 1;
+    aspect-ratio: 1.72;
+    width: 100%;
+    margin: 0;
+  }
+  #main.simplified-home #services .service-card-copy {grid-area: 2 / 1; gap: 13px}
+  #main.simplified-home #services .service-card-copy p:not(.service-card-tags) {font-size: 1rem; line-height: 1.58}
+  #main.simplified-home #services .service-card-action {display: inline-flex; align-items: center; min-height: 44px}
+  #main.simplified-home .mission-example .wrap {padding: 24px clamp(17px, 5vw, 28px)}
+  #main.simplified-home .mission-example-steps {grid-template-columns: minmax(0, 1fr)}
+  #main.simplified-home .mission-example-steps li,
+  #main.simplified-home #audience .audience-sector {padding-block: 15px; row-gap: 6px}
+  #main.simplified-home .mission-example-steps li p,
+  #main.simplified-home #audience .audience-sector p,
+  #main.simplified-home #about .bio-copy p {line-height: 1.58}
+  #main.simplified-home #about .bio {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px !important;
+    padding: 24px clamp(18px, 5vw, 32px) !important;
+  }
+  #main.simplified-home #about .profile-photo-frame,
+  #main.simplified-home #about img.portrait {width: 64px; height: 64px; display: block}
+  #main.simplified-home #about .profile-card-shell {
+    grid-area: auto;
+    justify-self: start;
+  }
+  #main.simplified-home #about .bio-copy {display: block; grid-area: auto; overflow-wrap: break-word}
+  #main.simplified-home #about .bio-copy h2 {margin-bottom: 12px}
+  #main.simplified-home #about .bio-copy .bio-statement {margin-block: 0 14px}
+  #main.simplified-home #illustration .journey-timeline li {padding-block: 13px}
+  #main.simplified-home #offers .pricing-client .pricing-card-grid {gap: 16px}
+  #main.simplified-home #offers .pricing-client .pricing-card {
+    display: flex;
+    gap: 9px;
+    padding: 19px;
+  }
+  #main.simplified-home #offers .pricing-client .pricing-card-name {font-size: 1.15rem !important}
+  #main.simplified-home #offers .pricing-client .pricing-card-rate {font-size: 1.36rem !important}
+  #main.simplified-home #offers .pricing-client .pricing-card-description {line-height: 1.56}
+  #main.simplified-home #offers .pricing-client .pricing-card .pricing-card-action {margin-top: 4px}
+  #main.simplified-home .onsite-secondary .wrap {padding-block: 23px}
+  #main.simplified-home .onsite-secondary-card .service-card-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  #main.simplified-home .onsite-secondary-card .service-card-link > img {
+    width: min(100%, 360px);
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1.8;
+    object-fit: cover;
+  }
+  #main.simplified-home .onsite-secondary-card .service-card-copy {
+    grid-area: auto;
+    gap: 12px;
+  }
+  #main.simplified-home #contact .two {gap: 26px}
+  #main.simplified-home #contact .form {gap: 18px}
+  #main.simplified-home #contact .journey-choice-grid,
+  #main.simplified-home #contact .journey-onsite-fields {grid-template-columns: minmax(0, 1fr)}
+  #main.simplified-home #contact :is(input,textarea,select):not([type=hidden]) {font-size: 1rem}
+  #main.simplified-home #contact fieldset {min-inline-size: 0}
+  #main.simplified-home #faq summary {min-height: 44px; align-content: center}
+}
+@media (max-width: 420px) {
+  /* Use the existing contact link rather than cover body text with the bubble. */
+  #app:has(#main.simplified-home) .whatsapp-floating {display: none}
+}
