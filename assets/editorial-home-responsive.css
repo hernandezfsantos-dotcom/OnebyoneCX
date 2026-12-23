@@ -929,3 +929,22 @@ html,body{background:var(--ob-paper);color:var(--ob-ink)}
   /* Use the existing contact link rather than cover body text with the bubble. */
   #app:has(#main.simplified-home) .whatsapp-floating {display: none}
 }
+
+/* Let white sections break up the warm editorial accents. */
+#main.simplified-home > :is(#services,#about,#offers,#contact,#faq) {
+  background: #fff;
+  border-radius: 0;
+}
+#main.simplified-home > :is(#audience,#latest-blog) {background: #faf8f4}
+#main.simplified-home > :is(#services,#offers,#contact) {
+  padding-block: clamp(46px, 6vw, 82px);
+}
+#main.simplified-home #contact .journey-form {background: transparent}
+#main.simplified-home #home video[data-editorial-video] {pointer-events: none}
+
+@media (max-width: 760px) {
+  #main.simplified-home > :is(#services,#offers,#contact) {
+    padding-block: clamp(40px, 10vw, 58px);
+  }
+  #main.simplified-home > #home.export-hero {padding-block-end: 40px}
+}
