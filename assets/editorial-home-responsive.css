@@ -848,7 +848,48 @@ html,body{background:var(--ob-paper);color:var(--ob-ink)}
   #main.simplified-home #about .bio-copy {display: block; grid-area: auto; overflow-wrap: break-word}
   #main.simplified-home #about .bio-copy h2 {margin-bottom: 12px}
   #main.simplified-home #about .bio-copy .bio-statement {margin-block: 0 14px}
-  #main.simplified-home #illustration .journey-timeline li {padding-block: 13px}
+  /* Three readable, consistently inset cards. Override the legacy timeline rail
+     and its nth-child surfaces together to avoid flush text on coloured blocks. */
+  #main.simplified-home #illustration .journey-timeline {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  #main.simplified-home #illustration .journey-timeline > li {
+    min-width: 0;
+    margin: 0;
+    padding: clamp(14px, 4vw, 22px);
+    border: 1px solid var(--ob-line);
+    border-radius: 14px;
+    background: var(--startup-surface);
+    box-shadow: none;
+  }
+  #main.simplified-home #illustration .journey-timeline > li:last-child {background: var(--ob-sage)}
+  #main.simplified-home #illustration .journey-phase {
+    gap: 8px;
+    margin: 0 0 8px;
+    font-size: .84rem;
+    line-height: 1.4;
+  }
+  #main.simplified-home #illustration .journey-phase::before {
+    width: 8px;
+    height: 8px;
+    flex: none;
+    box-shadow: none;
+  }
+  #main.simplified-home #illustration .journey-timeline h3 {
+    margin: 0 0 7px;
+    font-size: clamp(1.05rem, 4.65vw, 1.3rem);
+    line-height: 1.24;
+  }
+  #main.simplified-home #illustration .journey-timeline p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.54;
+  }
   #main.simplified-home #offers .pricing-client .pricing-card-grid {gap: 16px}
   #main.simplified-home #offers .pricing-client .pricing-card {
     display: flex;
