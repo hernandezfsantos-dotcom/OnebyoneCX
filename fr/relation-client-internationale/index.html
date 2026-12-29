@@ -35,14 +35,24 @@ html,body.service-page{background:var(--cx-beige);color:var(--services-ink)}
 .service-page :is(a,button,summary):focus-visible{outline-color:var(--cx-teal)}
 .service-page .service-footer{border-color:var(--cx-line)}
 </style><style id="cx-final-five-colours">
-/* OneByOne CX — five-colour brand palette: coral, white, blue-green, charcoal, neutral grey. */
-:root{--cx-coral:#ff5938;--cx-white:#ffffff;--cx-teal:#176f7a;--cx-ink:#202020;--cx-neutral:#f4f4f4;--cx-beige:var(--cx-white);--cx-sage:var(--cx-neutral);--paper:var(--cx-white);--ink:var(--cx-ink);--petrol:var(--cx-teal);--brand-coral:var(--cx-coral);--brand-coral-soft:var(--cx-neutral);--peach:var(--cx-neutral);--beige:var(--cx-white);--line:#e0e0e0;--muted:#555555}
+/* OneByOne CX — five-colour brand palette: coral, white, blue-green, charcoal, soft beige. */
+:root{--cx-coral:#ff5938;--cx-white:#ffffff;--cx-teal:#176f7a;--cx-ink:#202020;--cx-neutral:#f4ebdd;--cx-beige:#f4ebdd;--cx-sage:var(--cx-neutral);--paper:var(--cx-white);--ink:var(--cx-ink);--petrol:var(--cx-teal);--brand-coral:var(--cx-coral);--brand-coral-soft:var(--cx-neutral);--peach:var(--cx-neutral);--beige:var(--cx-white);--line:#e0e0e0;--muted:#555555}
 html,body{background:var(--cx-white)!important;color:var(--cx-ink)}
 .header,.header .top,.header .menu-panel,.footer{background:var(--cx-white)!important}
 .header .menu-panel .btn,#main.simplified-home #home .hero-actions .btn,#main.simplified-home .cx-product .cx-order,#main.simplified-home #contact button[type=submit],.service-page :is(.service-action,.service-card-action),.culture-section .culture-actions .btn{background:var(--cx-coral)!important;border-color:var(--cx-coral)!important;color:var(--cx-ink)!important}
 .header .menu-panel .btn:hover,#main.simplified-home #home .hero-actions .btn:hover,#main.simplified-home .cx-product .cx-order:hover,#main.simplified-home #contact button[type=submit]:hover,.service-page :is(.service-action,.service-card-action):hover,.culture-section .culture-actions .btn:not(:disabled):hover{background:var(--cx-coral)!important;border-color:var(--cx-coral)!important;color:var(--cx-ink)!important;box-shadow:0 0 0 2px var(--cx-ink)}
 .culture-section,.culture-tone-result{background:var(--cx-white)}.culture-settings,.culture-result pre,.culture-review,.culture-caution,#culture-availability{background:var(--cx-neutral)}
 ::selection{background:var(--cx-teal);color:var(--cx-white)}
+
+/* Balanced layout: white canvas and beige feature sections, never a full beige canvas. */
+:root{--cx-beige:#f4ebdd;--cx-neutral:var(--cx-beige);--cx-sage:var(--cx-beige);--paper:var(--cx-white);--brand-coral-soft:var(--cx-beige);--peach:var(--cx-beige);--services-sage:var(--cx-beige);--services-sage-strong:var(--cx-beige);--warm-peach:var(--cx-beige);--warm-mint:var(--cx-beige);--startup-bg:var(--cx-white);--startup-peach:var(--cx-beige);--startup-mint:var(--cx-beige);--ob-paper:var(--cx-white);--ob-sage:var(--cx-beige)}
+#main.simplified-home>#home,#main.simplified-home>#process,#main.simplified-home>#contact{background:var(--cx-white)!important}
+#main.simplified-home>#services,#main.simplified-home>#about{background:var(--cx-beige)!important}
+#main.simplified-home #offers.cx-support,#main.simplified-home .cx-product,#main.simplified-home #about .bio,#main.simplified-home #about .personal-quote{background:var(--cx-white)!important}
+#main.simplified-home #contact .journey-form{background:var(--cx-beige)!important}
+.blog-heading{background:var(--cx-white)!important}.blog-body{background:var(--cx-beige)!important}.blog-grid .blog-card{background:var(--cx-white)!important}
+.service-page .pricing-card.service-monthly,.service-page .pricing-card.pricing-project{background:var(--cx-beige)!important}
+.culture-section .culture-settings,.culture-result pre,.culture-review,.culture-caution,#culture-availability{background:var(--cx-beige)!important}
 </style></head>
 <body class="service-page">
 <header class="service-layout service-nav">
